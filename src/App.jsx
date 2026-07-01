@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import './App.css'
 
-function ProfileCard(props) {
+function ProfileCard({name, role, country}) {
   return(
-    <div>
-      <h1>{props.name}</h1>
-      <h3>{props.role}</h3>
-      <h3>{props.country}</h3>
+    <div className='card'>
+      <h1>{name}</h1>
+      <h3>{role}</h3>
+      <h3>{country}</h3>
       <button>View Profile</button>
     </div>
   )
